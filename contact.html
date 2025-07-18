@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Contact - Qasam Himoony</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Get in touch with Qasam Himoony - Frontend Developer. Available for web development projects and collaborations.">
+  <link rel="stylesheet" href="dist/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="body" data-theme="dark">
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <div class="header__container">
+      <div class="header__logo">
+        <a href="index.html" aria-label="Qasam Himoony - Frontend Developer">QH</a>
+      </div>
+      <nav class="header__nav" role="navigation" aria-label="Main navigation">
+        <ul class="header__nav-list">
+          <li><a href="index.html" class="header__nav-link">Home</a></li>
+          <li><a href="about.html" class="header__nav-link">About</a></li>
+          <li><a href="projects.html" class="header__nav-link">Projects</a></li>
+          <li><a href="contact.html" class="header__nav-link header__nav-link--active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="contact-hero" aria-labelledby="contact-title">
+      <div class="contact-hero__container">
+        <div class="contact-hero__content">
+          <h1 id="contact-title" class="contact-hero__title">Get In Touch</h1>
+          <p class="contact-hero__subtitle">Let's discuss your next web development project or collaboration opportunity
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-content">
+      <div class="contact-content__container">
+        <div class="contact-content__grid">
+          <div class="contact-info">
+            <h2 class="contact-info__title">Contact Information</h2>
+            <p class="contact-info__description">
+              I'm always interested in new opportunities and exciting projects. Whether you have a question about my
+              work,
+              want to discuss a potential collaboration, or just want to say hello, feel free to reach out!
+            </p>
+
+            <div class="contact-info__methods">
+              <div class="contact-method">
+                <div class="contact-method__icon">📧</div>
+                <div class="contact-method__content">
+                  <h3 class="contact-method__title">Email</h3>
+                  <div class="contact-method__details">
+                    <a href="mailto:201119@ppu.edu.ps" class="contact-method__link">201119@ppu.edu.ps</a>
+                    <a href="mailto:qasam.2001@gmail.com" class="contact-method__link">qasam.2001@gmail.com</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="contact-method__icon">📱</div>
+                <div class="contact-method__content">
+                  <h3 class="contact-method__title">Phone</h3>
+                  <div class="contact-method__details">
+                    <a href="tel:+970594395967" class="contact-method__link">+970 59 439 5967</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="contact-method__icon">🌐</div>
+                <div class="contact-method__content">
+                  <h3 class="contact-method__title">Social Media</h3>
+                  <div class="contact-method__details">
+                    <a href="https://github.com/qasam-himoony" class="contact-method__link" target="_blank"
+                      rel="noopener noreferrer">GitHub</a>
+                    <a href="https://linkedin.com/in/qasam-himoony" class="contact-method__link" target="_blank"
+                      rel="noopener noreferrer">LinkedIn</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h2 class="contact-form__title">Send a Message</h2>
+            <form class="contact-form__form" action="#" method="POST" novalidate>
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" name="name" class="form-input" required aria-describedby="name-error">
+                <span id="name-error" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" required aria-describedby="email-error">
+                <span id="email-error" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" name="subject" class="form-input" required
+                  aria-describedby="subject-error">
+                <span id="subject-error" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" rows="6" class="form-textarea" required
+                  aria-describedby="message-error"></textarea>
+                <span id="message-error" class="form-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="form-submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="availability" aria-labelledby="availability-title">
+      <div class="availability__container">
+        <div class="availability__content">
+          <h2 id="availability-title" class="availability__title">Current Availability</h2>
+          <div class="availability__status">
+            <div class="availability__indicator"></div>
+            <span class="availability__text">Available for new projects</span>
+          </div>
+          <p class="availability__description">
+            I'm currently open to new opportunities and exciting projects. Whether you're looking for a frontend
+            developer
+            for a short-term project or a long-term collaboration, I'd love to hear from you.
+          </p>
+          <div class="availability__specialties">
+            <h3 class="availability__specialties-title">I specialize in:</h3>
+            <ul class="availability__specialties-list">
+              <li>Responsive Web Design</li>
+              <li>Frontend Development</li>
+              <li>User Interface (UI) Development</li>
+              <li>Website Optimization</li>
+              <li>Cross-browser Compatibility</li>
+              <li>Web Accessibility</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer__container">
+      <div class="footer__content">
+        <p class="footer__text">&copy; 2024 Qasam Himoony. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="https://github.com/qasam-himoony" class="footer__social-link" aria-label="GitHub Profile"
+            target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/qasam-himoony" class="footer__social-link" aria-label="LinkedIn Profile"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

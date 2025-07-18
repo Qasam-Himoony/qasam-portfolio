@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Qasam Himoony - Frontend Developer Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Qasam Himoony - Frontend Developer specializing in modern web technologies. Computer Systems Engineering graduate with training in problem solving and web development.">
+  <link rel="stylesheet" href="dist/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="bod" data-theme="dark">
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <div class="header__container">
+      <div class="header__logo">
+        <a href="index.html" aria-label="Qasam Himoony - Frontend Developer">QH</a>
+      </div>
+      <nav class="header__nav" role="navigation" aria-label="Main navigation">
+        <ul class="header__nav-list">
+          <li><a href="index.html" class="header__nav-link header__nav-link--active">Home</a></li>
+          <li><a href="about.html" class="header__nav-link">About</a></li>
+          <li><a href="projects.html" class="header__nav-link">Projects</a></li>
+          <li><a href="contact.html" class="header__nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero__container">
+        <div class="hero__content">
+          <div class="hero__text">
+            <h1 id="hero-title" class="hero__title">
+              Hi, I'm <span class="hero__title--highlight">Qasam Himoony</span>
+            </h1>
+            <p class="hero__description">
+              Frontend Developer for web applications with a Bachelor's degree in Computer Systems Engineering.
+              I have experience in programming problem solving, computer hardware maintenance, and internet network
+              programming.
+              I strive to develop modern and user-friendly websites.
+            </p>
+            <div class="hero__actions">
+              <a href="contact.html" class="hero__btn hero__btn--primary" role="button">Get In Touch</a>
+              <a href="projects.html" class="hero__btn hero__btn--secondary" role="button">View My Work</a>
+            </div>
+          </div>
+          <div class="hero__image">
+            <img src="src/img/profile-photo.jpg" alt="Qasam Himoony - Frontend Developer" class="hero__photo">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured-projects" class="featured-projects" aria-labelledby="projects-title">
+      <div class="featured-projects__container">
+        <header class="featured-projects__header">
+          <h2 id="projects-title" class="featured-projects__title">Featured Projects</h2>
+          <p class="featured-projects__subtitle">
+            Here are some of my training projects that showcase my skills in frontend development
+          </p>
+        </header>
+
+        <div class="featured-projects__grid">
+          <article class="featured-projects__card">
+            <div class="featured-projects__card-image-wrapper">
+              <img src="src/img/project-1.jpg" alt="E-commerce Dashboard Screenshot"
+                class="featured-projects__card-image">
+            </div>
+            <div class="featured-projects__card-content">
+              <h3 class="featured-projects__card-title">E-commerce Dashboard</h3>
+              <p class="featured-projects__card-description">
+                A comprehensive admin dashboard for managing e-commerce operations with real-time sales analytics and
+                inventory management.
+                Training project that demonstrates my ability to work with data and interactive interfaces.
+              </p>
+              <div class="featured-projects__card-tech">
+                <ul class="featured-projects__tech-list" aria-label="Technologies used">
+                  <li class="featured-projects__tech-item">HTML5</li>
+                  <li class="featured-projects__tech-item">CSS3</li>
+                  <li class="featured-projects__tech-item">JavaScript</li>
+                  <li class="featured-projects__tech-item">Bootstrap</li>
+                </ul>
+              </div>
+              <a href="projects.html#project-1" class="featured-projects__card-link"
+                aria-label="View E-commerce Dashboard project">View Project</a>
+            </div>
+          </article>
+
+          <article class="featured-projects__card">
+            <div class="featured-projects__card-image-wrapper">
+              <img src="src/img/project-2.jpg" alt="Weather App Screenshot" class="featured-projects__card-image">
+            </div>
+            <div class="featured-projects__card-content">
+              <h3 class="featured-projects__card-title">Weather Forecast App</h3>
+              <p class="featured-projects__card-description">
+                A responsive web application for displaying weather forecasts with location-based search and interactive
+                maps.
+                Uses external APIs and supports multiple languages with modern and user-friendly design.
+              </p>
+              <div class="featured-projects__card-tech">
+                <ul class="featured-projects__tech-list" aria-label="Technologies used">
+                  <li class="featured-projects__tech-item">HTML5</li>
+                  <li class="featured-projects__tech-item">SCSS</li>
+                  <li class="featured-projects__tech-item">JavaScript</li>
+                  <li class="featured-projects__tech-item">Weather API</li>
+                </ul>
+              </div>
+              <a href="projects.html#project-2" class="featured-projects__card-link"
+                aria-label="View Weather Forecast App project">View Project</a>
+            </div>
+          </article>
+
+          <article class="featured-projects__card">
+            <div class="featured-projects__card-image-wrapper">
+              <img src="src/img/project-3.jpg" alt="Task Management App Screenshot"
+                class="featured-projects__card-image">
+            </div>
+            <div class="featured-projects__card-content">
+              <h3 class="featured-projects__card-title">Task Management System</h3>
+              <p class="featured-projects__card-description">
+                A collaborative task management platform with drag-and-drop functionality and progress tracking.
+                Training project that demonstrates my understanding of user experience and advanced element interaction.
+              </p>
+              <div class="featured-projects__card-tech">
+                <ul class="featured-projects__tech-list" aria-label="Technologies used">
+                  <li class="featured-projects__tech-item">HTML5</li>
+                  <li class="featured-projects__tech-item">CSS Grid</li>
+                  <li class="featured-projects__tech-item">JavaScript ES6</li>
+                  <li class="featured-projects__tech-item">Local Storage</li>
+                </ul>
+              </div>
+              <a href="projects.html#project-3" class="featured-projects__card-link"
+                aria-label="View Task Management System project">View Project</a>
+            </div>
+          </article>
+        </div>
+
+        <footer class="featured-projects__footer">
+          <a href="projects.html" class="featured-projects__view-all" role="button">View All Projects</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer__container">
+      <div class="footer__content">
+        <p class="footer__text">&copy; 2024 Qasam Himoony. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="https://github.com/qasam-himoony" class="footer__social-link" aria-label="GitHub Profile"
+            target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/qasam-himoony" class="footer__social-link" aria-label="LinkedIn Profile"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

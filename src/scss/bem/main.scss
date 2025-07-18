@@ -1,0 +1,16 @@
+// Main SCSS file following BEM methodology
+// Import base styles and variables
+@use 'variables';
+@use 'base';
+@use 'animations';
+
+
+// Import all blocks
+@use 'blocks/header';
+@use 'blocks/hero';
+@use 'blocks/featured-projects';
+@use 'blocks/footer';
+@use 'blocks/about';
+@use 'blocks/contact';
+@use 'blocks/projects';
+
